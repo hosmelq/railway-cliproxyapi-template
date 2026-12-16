@@ -1,4 +1,4 @@
-FROM eceasy/cli-proxy-api:latest@sha256:e3f99bc030c78a8300dfa2ec0e408a3c7afd8e4d94ab8c0ee7f0012802089663
+FROM eceasy/cli-proxy-api:latest@sha256:b34fa1e681b027bf58f177e16043fcb6909d895c01cabe10ff70786ce2e4dfd2
 
 ENV PORT=8317
 
