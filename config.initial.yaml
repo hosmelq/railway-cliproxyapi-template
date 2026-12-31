@@ -6,6 +6,12 @@ management:
   allow-remote: true
 oauth:
   auth-dir: /data/auths
+  model-alias:
+    codex:
+      # Codex's image generator always asks for gpt-image-2.
+      - alias: gpt-image-2
+        fork: true
+        name: gpt-image-2.6
   providers:
     aistudio:
       ws-auth: true
